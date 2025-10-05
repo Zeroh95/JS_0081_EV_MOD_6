@@ -1,0 +1,23 @@
+
+
+<h2>Nuevo contacto</h2>
+
+{{#if error}}
+<p style="color:red">{{error}}</p>
+{{/if}}
+
+<form action="/nuevo" method="post" class="formulario">
+    <label>Nombre
+        <input name="nombre" value="{{form.nombre}}" required pattern="^[A-Za-zÀ-ÿ\s]{3,50}$" title="Solo letras y espacios, entre 3 y 50 caracteres">
+    </label>
+
+    <label>Teléfono
+        <input name="telefono" value="{{form.telefono}}" required pattern="[0-9]{8,15}" title="Ingresa solo números (8-15 dígitos)">
+    </label>
+
+    <label>Email
+        <input name="email" type="email" value="{{form.email}}" required pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" title="Ingresa un email válido">
+    </label>
+
+    <button type="submit">Guardar</button>
+</form>

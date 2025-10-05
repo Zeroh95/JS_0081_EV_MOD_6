@@ -1,0 +1,31 @@
+
+
+<h2>Lista de Contactos</h2>
+
+{{#if contactos.length}}
+<table class="contactos">
+    <thead>
+        <tr>
+            <th>Nombre</th>
+            <th>Teléfono</th>
+            <th>Email</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        {{#each contactos}}
+        <tr>
+            <td>{{this.nombre}}</td>
+            <td>{{this.telefono}}</td>
+            <td>{{this.email}}</td>
+            <td class="acciones">
+                <a href="/editar/{{this.id}}" class="btn-editar">Editar</a>
+                <a href="/eliminar/{{this.id}}" class="btn-eliminar">Eliminar</a>
+            </td>
+        </tr>
+        {{/each}}
+    </tbody>
+</table>
+{{else}}
+<p>No hay contactos registrados.</p>
+{{/if}}

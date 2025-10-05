@@ -1,0 +1,4 @@
+[
+{"id": "1", "nombre": "María Pérez", "telefono": "+56 9 1234 5678", "email": "maria.perez@example.com"},
+{"id": "2", "nombre": "Juan González", "telefono": "+56 9 8765 4321", "email": "juan.gonzalez@example.com"}
+]

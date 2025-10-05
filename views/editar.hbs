@@ -1,0 +1,19 @@
+
+
+<h2>Editar contacto</h2>
+
+<form action="/editar/{{contact.id}}" method="post" class="formulario">
+    <label>Nombre
+        <input name="nombre" value="{{contact.nombre}}" required pattern="^[A-Za-zÀ-ÿ\s]{3,50}$" title="Solo letras y espacios, entre 3 y 50 caracteres">
+    </label>
+
+    <label>Teléfono
+        <input name="telefono" value="{{contact.telefono}}" required pattern="[0-9]{8,15}" title="Ingresa solo números (8-15 dígitos)">
+    </label>
+
+    <label>Email
+        <input name="email" type="email" value="{{contact.email}}" required pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" title="Ingresa un email válido">
+    </label>
+
+    <button type="submit">Actualizar</button>
+</form>
